@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "keyId": 1,
+  "policyVersion": 2,
+  "issuedAtSec": 1798681820,
+  "minVersionCode": 33,
+  "latestVersionCode": 37,
+  "updateMessage": "تحديث v0.20.1 متاح: تحسينات التوافق والأمان والأداء",
+  "revokedLicenseHashes": [],
+  "revokedDeviceHashes": [],
+  "overrides": {
+    "40ed10b6f756a5f31b279442cc9c7ba4119818e838721c5ed48070652731b570": "AH1-AQECAMd-5-ST9Rx1CCEYSV-AwvJvW2s1nCttFs-ra5HH9xZgXh6JkEhVJYHBu6cDNxGHBBAiCLro3oMdfA1oLoZeZgiqf6RArlzL81Kdb0a3caZiX_EYNAC-dI2WBw"
+  },
+  "signature": "Nu-UVPrbeu2cK6Sgwxt7ObYMaJkEevhDOP-ewTcocB5U08PuGgG1cmQi9kHJW4pbxxivWHatcOVKJOhx4-MNLg"
+}
