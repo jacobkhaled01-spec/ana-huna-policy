@@ -1,15 +1,17 @@
 {
   "schema": 1,
   "keyId": 1,
-  "policyVersion": 7,
-  "issuedAtSec": 1798766423,
+  "policyVersion": 8,
+  "issuedAtSec": 1798766588,
   "minVersionCode": 33,
   "latestVersionCode": 38,
   "updateMessage": "يتوفر إصدار جديد v0.20.2",
-  "revokedLicenseHashes": [],
-  "revokedDeviceHashes": [],
-  "overrides": {
-    "40ed10b6f756a5f31b279442cc9c7ba4119818e838721c5ed48070652731b570": "AH1-AQECAMd-5-ST9Rx1CCEYSV-AwvJvW2s1nCttFs-ra5HH9xZgXh6JkEhVJYHBu6cDNxGHBBAiCLro3oMdfA1oLoZeZgiqf6RArlzL81Kdb0a3caZiX_EYNAC-dI2WBw"
-  },
-  "signature": "YdzfzLS9-lxnGZ5hF9tyi_zdccSS8l2o5GrGtl5iCS9ipd_wRQefaDkJGbae7L_i4kJVoZPXcDx64nR_s0ivcw"
+  "revokedLicenseHashes": [
+    "7c7daa14f4cfd670955663c49f0d1a9fb06964b7a12cd05f7cabe7c83a667e33"
+  ],
+  "revokedDeviceHashes": [
+    "1549527535ef4a6e91357c5cb1ab2e01fe481dfca6d7516d3a00cd5fcd3e83c5"
+  ],
+  "overrides": {},
+  "signature": "Uogroya5r_NrTC9yjqT47s8UT-3SgR3L2oeBE-Pnz1WTktjVX3Rt444TmTi5FaNGYHskDhcNxlbgwt9_cKPrPQ"
 }
