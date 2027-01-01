@@ -1,15 +1,15 @@
 {
   "schema": 1,
   "keyId": 1,
-  "policyVersion": 10,
-  "issuedAtSec": 1798772923,
+  "policyVersion": 11,
+  "issuedAtSec": 1798806722,
   "minVersionCode": 33,
-  "latestVersionCode": 38,
+  "latestVersionCode": 47,
   "updateMessage": "يتوفر إصدار جديد v0.20.2",
   "revokedLicenseHashes": [
     "7c7daa14f4cfd670955663c49f0d1a9fb06964b7a12cd05f7cabe7c83a667e33"
   ],
   "revokedDeviceHashes": [],
   "overrides": {},
-  "signature": "swk_jZ9AJi8onPr6BMd1VTfJR_stj6DGMd08PrZfNmujX4hl6lb8BvlZmjAc-ehsGD9MS8WpKDuWJI1hCskcSQ"
+  "signature": "6b_Ipfjw6gk-qewzoGi5lrt00Nv4DnzLgM2a40e9dzLUl31bflEez7RSAotkp8UDM6a89ddw4BV8kndjlBnwOw"
 }
